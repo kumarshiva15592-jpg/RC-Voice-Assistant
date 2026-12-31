@@ -248,7 +248,7 @@ class MainActivity : android.app.Activity() {
             val cell = appView(app, false)
             val width = resources.displayMetrics.widthPixels / grid.columnCount - dp(16)
             grid.addView(cell, GridLayout.LayoutParams().apply {
-                width = width
+                this.width = width
                 height = dp(88)
                 setMargins(dp(4), dp(3), dp(4), dp(3))
             })
