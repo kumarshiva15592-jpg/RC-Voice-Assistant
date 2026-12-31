@@ -1,5 +1,7 @@
 # Moto Style Launcher
 
+Part of the RC-Voice-Assistant repository.
+
 A lightweight Android home-screen launcher written in Kotlin. It uses Android's standard launcher APIs and does not include Motorola logos or assets.
 
 ## Features
